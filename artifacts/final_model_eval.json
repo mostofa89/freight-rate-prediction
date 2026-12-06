@@ -1,0 +1,35 @@
+{
+  "CatBoost MAE-loss": {
+    "MAE": 122.32,
+    "RMSE": 638.45,
+    "MAPE": 5.32,
+    "R2": 0.825
+  },
+  "CatBoost RMSE-loss": {
+    "MAE": 126.93,
+    "RMSE": 637.95,
+    "MAPE": 5.93,
+    "R2": 0.8252
+  },
+  "50/50 blend": {
+    "MAE": 120.84,
+    "RMSE": 637.43,
+    "MAPE": 5.39,
+    "R2": 0.8255
+  },
+  "blend x 1.01 (final)": {
+    "MAE": 108.47,
+    "RMSE": 633.67,
+    "MAPE": 4.95,
+    "R2": 0.8276
+  },
+  "final, non-surge rows only": {
+    "MAE": 72.39,
+    "RMSE": 294.45,
+    "MAPE": 4.55,
+    "R2": 0.9563
+  },
+  "_n_train": 38263,
+  "_n_holdout": 9523,
+  "_surge_share_of_sq_err": 0.7854
+}

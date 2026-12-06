@@ -1,16 +1,3 @@
-"""Exploratory data analysis (EDA) for the freight-rate assessment.
-
-How to run (from the repository root):
-    python eda.py
-
-What it does:
-    - prints the main findings to the screen
-    - saves the charts to the folder  eda_outputs/
-
-Data used:
-    data/train_test.csv   (labelled loads, Jan-Oct 2025)
-    data/validation.csv   (loads we must predict, Nov-Dec 2025)
-"""
 from pathlib import Path
 
 import matplotlib
