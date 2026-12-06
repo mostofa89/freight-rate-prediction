@@ -1,0 +1,82 @@
+{
+  "dq": {
+    "train_rows": 48000,
+    "val_rows": 12000,
+    "dup_load_ids": 0,
+    "neg_weight_train": 292,
+    "neg_weight_val": 145,
+    "min_weight": -47500.0,
+    "missing_weight_train": 300,
+    "missing_weight_val": 165,
+    "missing_mi_train": 374,
+    "missing_mi_val": 249,
+    "val_only_cities": [
+      "Allentown",
+      "Charlotte",
+      "Chicago",
+      "Jackson",
+      "Knoxville",
+      "Laredo",
+      "Norfolk",
+      "San Diego"
+    ]
+  },
+  "rate_stats": {
+    "min": 57.22,
+    "max": 25533.0,
+    "mean": 2374.0,
+    "median": 2030.76,
+    "rpm_median": 2.15,
+    "corr_distance": 0.909
+  },
+  "surge_rows": 270,
+  "surge_auc_5fold": 0.547,
+  "model_comparison_holdout": {
+    "Ridge": {
+      "MAE": 131.48,
+      "RMSE": 639.2,
+      "MAPE": 6.48,
+      "R2": 0.8246
+    },
+    "Random Forest": {
+      "MAE": 134.36,
+      "RMSE": 641.61,
+      "MAPE": 5.81,
+      "R2": 0.8232
+    },
+    "Extra Trees": {
+      "MAE": 121.51,
+      "RMSE": 640.37,
+      "MAPE": 5.16,
+      "R2": 0.8239
+    },
+    "HistGradientBoosting": {
+      "MAE": 125.92,
+      "RMSE": 637.31,
+      "MAPE": 5.62,
+      "R2": 0.8256
+    },
+    "LightGBM": {
+      "MAE": 150.26,
+      "RMSE": 646.75,
+      "MAPE": 6.58,
+      "R2": 0.8204
+    },
+    "CatBoost MAE-loss": {
+      "MAE": 122.32,
+      "RMSE": 638.45,
+      "MAPE": 5.32,
+      "R2": 0.825
+    }
+  },
+  "feature_importance_top8": {
+    "gc_distance": 24.3,
+    "rpm_hint": 19.8,
+    "distance": 19.2,
+    "abs_dlon": 6.8,
+    "mi_x_distance": 6.6,
+    "weight_x_distance": 6.6,
+    "equipment": 5.9,
+    "lon_mid": 3.9
+  }
+}

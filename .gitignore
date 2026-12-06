@@ -1,4 +1,5 @@
+.venv/
 catboost_info/
 __pycache__/
 *.pyc
-*.csv
+.DS_Store
